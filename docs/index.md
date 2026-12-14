@@ -14,7 +14,7 @@ Awesome Android Keyboards is a professional index for the android keyboard ecosy
 
 The list is intentionally conservative. It does not rank projects by hype, copy marketing text, or treat closed-source claims as implementation facts. Each entry is backed by structured data in YAML, source links, maintenance notes, privacy/network signals, theme suitability, Chinese input support, and a short original review.
 
-Data file: [`data/keyboards.yml`](https://github.com/ideas-no996/awesome-android-keyboards/blob/main/data/keyboards.yml). Generated from structured data on 2026-12-07.
+Data file: [`data/keyboards.yml`](https://github.com/ideas-no996/awesome-android-keyboards/blob/main/data/keyboards.yml). Generated from structured data on 2026-12-14.
 
 ## Table of Contents
 
@@ -50,6 +50,7 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 | Gboard | [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) | Proprietary | N/A | Chinese: good<br>Theme: good<br>Offline: partial<br>Privacy: medium | Best baseline recommendation for users who want reliability and broad language support. |
 | Microsoft SwiftKey | [Microsoft SwiftKey](https://www.microsoft.com/swiftkey) | Proprietary | N/A | Chinese: good<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Strong mainstream choice for users who value prediction quality and visual customization. |
 | Sogou IME | [Sogou IME](https://shurufa.sogou.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Useful reference point for Chinese commercial keyboard features and theme marketplaces. |
+| UnimeType | [UnimeType](https://unimetype.com/) | Proprietary | N/A | Chinese: good<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods. |
 | WeChat Keyboard | [WeChat Keyboard](https://z.weixin.qq.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical option for Chinese users already living in Tencent services. |
 
 ### Open Source Keyboards
@@ -88,6 +89,7 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 | FUTO Keyboard | [FUTO Keyboard](https://github.com/futo-org/android-keyboard) | NOASSERTION | 3,572 | Chinese: basic<br>Theme: good<br>Offline: Yes<br>Privacy: high | Interesting bridge between mainstream prediction quality and privacy-first design. |
 | Microsoft SwiftKey | [Microsoft SwiftKey](https://www.microsoft.com/swiftkey) | Proprietary | N/A | Chinese: good<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Strong mainstream choice for users who value prediction quality and visual customization. |
 | Sogou IME | [Sogou IME](https://shurufa.sogou.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Useful reference point for Chinese commercial keyboard features and theme marketplaces. |
+| UnimeType | [UnimeType](https://unimetype.com/) | Proprietary | N/A | Chinese: good<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods. |
 
 ### Developer / Hacker Keyboards
 
