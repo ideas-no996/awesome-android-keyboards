@@ -208,6 +208,51 @@ keyboards:
   last_verified: '2026-06-09'
   notes: Long-running Chinese IME with strong phrase prediction and skin culture.
   recommendation_reason: Useful reference point for Chinese commercial keyboard features and theme marketplaces.
+- name: UnimeType
+  category: Commercial Keyboards
+  secondary_categories:
+  - AI-assisted Keyboards
+  repo_url: null
+  website_url: https://unimetype.com/
+  fdroid_url: null
+  play_store_url: https://play.google.com/store/apps/details?id=com.figurich.unimetype.android
+  license: Proprietary
+  open_source: false
+  stars: null
+  forks: null
+  last_commit: null
+  last_release: null
+  archived: null
+  maintenance_status: active
+  tech_stack: Proprietary Android IME (Kotlin)
+  android_ime_framework: Android InputMethodService
+  chinese_support: good
+  languages:
+  - Multilingual
+  - English
+  - Chinese
+  - Japanese
+  - Arabic
+  - Hindi
+  theme_system: basic
+  customization_level: medium
+  offline_support: partial
+  privacy_level: medium
+  network_requirement: required for script conversion (cloud or BYOK endpoint); direct Latin typing works offline
+  glide_typing: false
+  voice_input: false
+  ai_features: integrated
+  dictionary_prediction: basic
+  development_feasibility: low
+  architecture_complexity: high
+  suitable_for_ios_like_theme: false
+  suitable_for_glassmorphism: false
+  source_urls:
+  - https://unimetype.com/
+  - https://play.google.com/store/apps/details?id=com.figurich.unimetype.android
+  last_verified: '2026-12-14'
+  notes: Multilingual Android keyboard that types romanized scripts (Pinyin, Romaji, Hinglish, Arabizi) and English on a single Latin layout without switching keyboards, converting text in place on demand.
+  recommendation_reason: Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods.
 - name: HeliBoard
   category: Open Source Keyboards
   secondary_categories:
