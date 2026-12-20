@@ -46,6 +46,7 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 | Gboard | [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) | Proprietary | N/A | Chinese: good<br>Theme: good<br>Offline: partial<br>Privacy: medium | Best baseline recommendation for users who want reliability and broad language support. |
 | Microsoft SwiftKey | [Microsoft SwiftKey](https://www.microsoft.com/swiftkey) | Proprietary | N/A | Chinese: good<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Strong mainstream choice for users who value prediction quality and visual customization. |
 | Sogou IME | [Sogou IME](https://shurufa.sogou.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Useful reference point for Chinese commercial keyboard features and theme marketplaces. |
+| UnimeType | [UnimeType](https://unimetype.com/) | Proprietary | N/A | Chinese: good<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods. |
 | WeChat Keyboard | [WeChat Keyboard](https://z.weixin.qq.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical option for Chinese users already living in Tencent services. |
 
 ### Open Source Keyboards
@@ -84,6 +85,7 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 | FUTO Keyboard | [FUTO Keyboard](https://github.com/futo-org/android-keyboard) | NOASSERTION | 3,605 | Chinese: basic<br>Theme: good<br>Offline: Yes<br>Privacy: high | Interesting bridge between mainstream prediction quality and privacy-first design. |
 | Microsoft SwiftKey | [Microsoft SwiftKey](https://www.microsoft.com/swiftkey) | Proprietary | N/A | Chinese: good<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Strong mainstream choice for users who value prediction quality and visual customization. |
 | Sogou IME | [Sogou IME](https://shurufa.sogou.com/) | Proprietary | N/A | Chinese: excellent<br>Theme: advanced<br>Offline: partial<br>Privacy: medium | Useful reference point for Chinese commercial keyboard features and theme marketplaces. |
+| UnimeType | [UnimeType](https://unimetype.com/) | Proprietary | N/A | Chinese: good<br>Theme: basic<br>Offline: partial<br>Privacy: medium | Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods. |
 
 ### Developer / Hacker Keyboards
 
@@ -202,6 +204,28 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 - **Short review:** Long-running Chinese IME with strong phrase prediction and skin culture.
 - **Sources:** [Source 1](https://shurufa.sogou.com/)
 - **Last verified:** 2026-06-09
+
+</details>
+
+<details>
+<summary><strong>UnimeType</strong> details</summary>
+
+- **Name:** UnimeType
+- **Repository / Website:** [Website](https://unimetype.com/); [Play Store](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android)
+- **License:** Proprietary
+- **Stars:** N/A
+- **Last commit:** N/A
+- **Last release:** N/A
+- **Tech stack:** Proprietary Android IME (Kotlin)
+- **Chinese support:** good
+- **Theme system:** basic
+- **Offline support:** partial
+- **Privacy:** medium
+- **Development feasibility:** low
+- **Recommended use case:** Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods.
+- **Short review:** Multilingual Android keyboard that types romanized scripts (Pinyin, Romaji, Hinglish, Arabizi) and English on a single Latin layout without switching keyboards, converting text in place on demand.
+- **Sources:** [Source 1](https://unimetype.com/); [Source 2](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android)
+- **Last verified:** 2026-12-14
 
 </details>
 
@@ -606,6 +630,28 @@ The tables stay intentionally compact. Full evaluation fields live in `data/keyb
 - **Short review:** Long-running Chinese IME with strong phrase prediction and skin culture.
 - **Sources:** [Source 1](https://shurufa.sogou.com/)
 - **Last verified:** 2026-06-09
+
+</details>
+
+<details>
+<summary><strong>UnimeType</strong> details</summary>
+
+- **Name:** UnimeType
+- **Repository / Website:** [Website](https://unimetype.com/); [Play Store](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android)
+- **License:** Proprietary
+- **Stars:** N/A
+- **Last commit:** N/A
+- **Last release:** N/A
+- **Tech stack:** Proprietary Android IME (Kotlin)
+- **Chinese support:** good
+- **Theme system:** basic
+- **Offline support:** partial
+- **Privacy:** medium
+- **Development feasibility:** low
+- **Recommended use case:** Practical commercial option for bilingual users who mix English with romanized scripts across apps without switching input methods.
+- **Short review:** Multilingual Android keyboard that types romanized scripts (Pinyin, Romaji, Hinglish, Arabizi) and English on a single Latin layout without switching keyboards, converting text in place on demand.
+- **Sources:** [Source 1](https://unimetype.com/); [Source 2](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android)
+- **Last verified:** 2026-12-14
 
 </details>
 
