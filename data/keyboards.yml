@@ -761,3 +761,46 @@ keyboards:
   last_verified: '2026-06-09'
   notes: Official Android documentation for building custom input methods.
   recommendation_reason: Start here before copying any existing keyboard architecture.
+
+- name: Nokshi Keyboard
+  category: Open Source Keyboards
+  secondary_categories:
+  - Theme and Customization Resources
+  repo_url: https://github.com/saha-likhon/Nokshi-Keyboard
+  website_url: https://getnokshi.asf.run/
+  fdroid_url: null
+  play_store_url: null
+  license: Apache-2.0
+  open_source: true
+  stars: 5
+  forks: 1
+  last_commit: '2026-12-25'
+  last_release: v4.1.0
+  archived: false
+  maintenance_status: active
+  tech_stack: Kotlin Android IME
+  android_ime_framework: Android InputMethodService
+  chinese_support: none
+  languages:
+  - Bengali
+  - Banglish
+  - English
+  theme_system: good
+  customization_level: high
+  offline_support: true
+  privacy_level: high
+  network_requirement: none for core typing; optional for GIF search
+  glide_typing: false
+  voice_input: false
+  ai_features: none
+  dictionary_prediction: basic
+  development_feasibility: medium
+  architecture_complexity: medium
+  suitable_for_ios_like_theme: false
+  suitable_for_glassmorphism: false
+  source_urls:
+  - https://github.com/saha-likhon/Nokshi-Keyboard
+  - https://getnokshi.asf.run/
+  last_verified: '2026-12-25'
+  notes: Free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, Banglish input, 160 themes, emoji and GIFs. No ads and no account needed.
+  recommendation_reason: A focused option for Bengali typing on Android, with several familiar layouts and extensive theming in a free, open-source package.
